@@ -1,0 +1,21 @@
+<xs:schema version="1.0"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="raiz">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="entrada" maxOccurs="unbounded"/>
+            </xs:sequence>
+           
+        </xs:complexType>
+    </xs:element>
+   
+    <xs:element name="entrada">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="noMensaje" type="xs:int"/>
+                <xs:element name="noUsuario" type="xs:int"/>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
