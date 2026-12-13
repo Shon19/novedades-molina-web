@@ -1,0 +1,44 @@
+header {
+    background-color: #075985;
+}
+
+#imagenPersonal {
+    width: 15%;
+}
+
+img {
+    width: 15%;
+}
+
+#contenedor1 {
+    padding: 3%;
+}
+
+footer {
+    text-align: center;
+    background-color: #0B1F3A;
+    padding: 1%;
+    color: #FFFFFF;
+    font-size: 1.2em;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+footer img {
+    width: 70px;
+    height: 55%;
+}
+
+#Contenedor1 {
+    padding: 3%;
+}
+
+footer img {
+    width: 5%;
+    margin: 0.10%;
+}
+
+#carouselExample {
+    padding-left: 35%;
+    background-color: #075985;
+    text-align: center;
+}
