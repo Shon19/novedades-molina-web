@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<usuarios>
+  <usuario>
+    <noUsuario>1</noUsuario>
+    <nombre>Hector</nombre>
+    <apellidoP>Ramiro</apellidoP>
+    <apellidoM>Molina</apellidoM>
+    <correo>hector@ejemplo.com</correo>
+    <pais>Mexico</pais>
+  </usuario>
+  <usuario>
+    <noUsuario>2</noUsuario>
+    <nombre>Luis</nombre>
+    <apellidoP>Garcia</apellidoP>
+    <apellidoM>Lopez</apellidoM>
+    <correo>luis@ejemplo.com</correo>
+    <pais>Mexico</pais>
+  </usuario>
+</usuarios>

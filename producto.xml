@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<productos>
+  <producto>
+    <noProducto>1</noProducto>
+    <nombre>Cargador USB-C</nombre>
+    <descripcion>Cargador de 20W</descripcion>
+    <precio>$150</precio>
+    <cantidadExistencia>5</cantidadExistencia>
+    <noCategoria>1</noCategoria>
+  </producto>
+  <producto>
+    <noProducto>2</noProducto>
+    <nombre>Audifonos Bluetooth</nombre>
+    <descripcion>Audifonos inalambricos</descripcion>
+    <precio>$250</precio>
+    <cantidadExistencia>3</cantidadExistencia>
+    <noCategoria>2</noCategoria>
+  </producto>
+</productos>

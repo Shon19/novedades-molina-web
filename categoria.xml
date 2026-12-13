@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<raiz>
+  <entrada>
+    <noCategoria>1</noCategoria>
+    <nombre>Electronica</nombre>
+    <descripcion>Cargadores y cables USB</descripcion>
+  </entrada>
+
+  <entrada>
+    <noCategoria>2</noCategoria>
+    <nombre>Audio</nombre>
+    <descripcion>Audifonos y bocinas</descripcion>
+  </entrada>
+
+</raiz>

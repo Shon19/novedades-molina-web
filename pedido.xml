@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<raiz>
+  <entrada>
+    <noPedido>1</noPedido>
+    <noUsuario>1</noUsuario>
+    <fecha>2026-11-27</fecha>
+  </entrada>
+
+  <entrada>
+    <noPedido>2</noPedido>
+    <noUsuario>2</noUsuario>
+    <fecha>2026-11-28</fecha>
+  </entrada>
+
+</raiz>

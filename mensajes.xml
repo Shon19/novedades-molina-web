@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<raiz>
+  <entrada>
+    <noMensaje>1</noMensaje>
+    <noUsuario>1</noUsuario>
+    <mensaje>Hola quiero cotizar un cargador</mensaje>
+  </entrada>
+
+  <entrada>
+    <noMensaje>2</noMensaje>
+    <noUsuario>2</noUsuario>
+    <mensaje>Solicito informacion de audifonos</mensaje>
+  </entrada>
+</raiz>
